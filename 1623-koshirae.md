@@ -125,6 +125,8 @@
 
 > **1623 年压切旧拵 ≠ 今天的压切现存拵。**
 
+[福冈市博物馆 2018 年展览手册（PDF 第 2 页）](https://museum.city.fukuoka.jp/archives/exhibition/2018/kuroda/images/kuroda/pdf/kuroda_leaflet.pdf#page=2)将 14 号安宅切拵与 15 号压切长谷部拵放在同一页供对照。图中是两套现存实物，并非 1623 年旧拵的复原。
+
 ## 7. 重要的复制关系
 
 ### 1623
