@@ -13,6 +13,7 @@
 ### 织田信长 → 黑田孝高的赠刀传统
 
 -   **《黒田家譜》记日期及赐刀，不记刀名。** [1911 年《益軒全集》卷五所收《黒田家譜》卷一，第 31 页（国会图书馆第 11 帧）](https://dl.ndl.go.jp/pid/1023982/1/11)记小寺政职遣黑田孝高为使者，孝高于天正三年旧历七月赴岐阜；[第 32 页（第 12 帧）](https://dl.ndl.go.jp/pid/1023982/1/12)记信长赐「御太刀一腰」，未具刀名，亦未见具体日。七月已有家谱正文为据，不是 1916 年《黒田如水伝》新增的说法。
+-   **早期写本复核（宝永本）：** 大野城市藏竹田文库 県指10-1-2《黒田家譜》卷一，[福冈县立图书馆数字目录](https://adeac.jp/fukuoka-pref-lib/catalog/mp020390-100020)（江户时代 17～18 世纪、CC BY 4.0）。[馆方解题](https://adeac.jp/fukuoka-pref-lib/top/topg/theme/kinsei/kaidai_kurodakahu_kurodazokukahu.pdf#page=1)列其为宝永本，可能以贞享本清书本为修订底稿。影像实读：[第 15 帧](https://iiif.adeac.jp/iiif/3/4000115100%2Fkafu01i%2F015.tif/full/2000,/0/default.jpg)右页题次「天正三年 孝高三十歳」；[第 19 帧](https://iiif.adeac.jp/iiif/3/4000115100%2Fkafu01i%2F019.tif/full/max/0/default.jpg)右页自右第 4～5 行见「其年の七月岐阜へ行て」；[第 22 帧](https://iiif.adeac.jp/iiif/3/4000115100%2Fkafu01i%2F022.tif/full/max/0/default.jpg)右页自右第 1～2 行记赐太刀一腰、告归姬路（释读参照 1911 年印本）。这些是数字影像号，不是印本页码；原文仍未写刀名或具体日。此为同一编纂传统的早期写本旁证，不是 1575 年当时的记录，不能单凭它确认所赐太刀即长谷部。影像来源：大野城市藏，福冈县立图书馆数字图书馆。
 -   **福冈市博物馆将所赐太刀认作压切长谷部。** [馆方 2000 年展览解说 No. 165「名物刀のお話」第 1 项](https://museum.city.fukuoka.jp/archives/leaflet/165/index.html)先据《御当家御重宝故実》说明刀名来历，再转述《黒田家譜》的岐阜赐刀，随后由馆方解说明确认定是这把刀。[馆方藏品说明](https://museum.city.fukuoka.jp/archives/collection/katana/katana01.html)另引黑田家重宝记录，将压切的赠受双方记为信长与如水，但引文未把它明确系于七月的岐阜会面。享保元年（1716）高田十助抄本的相应条目仍待核。
 
 ## 大磨上：时间未知
